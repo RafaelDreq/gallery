@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Photography</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./serif.woff2">
+  <script type="module" src="./unlock.js"></script>
+</head>
+<body class="waiting"><section id="locked"><h2>Private gallery</h2><p>Open the complete invitation link to view the photographs.</p></section>
+  <a class="skip" href="#work">Skip to photographs</a>
+  <header id="mast" class="inset">
+    <a class="brand" href="./" aria-label="Home"></a>
+    <nav>
+      <a href="#work" class="current">Work</a>
+      <button id="aboutOpen">About</button>
+      <button id="contactOpen" class="contact" hidden>Contact <span data-icon="external" data-size="15"></span></button>
+      <span class="divider"></span>
+      <button id="fullscreen" class="icon" data-icon="expand" aria-label="Enter fullscreen"></button>
+    </nav>
+  </header>
+  <main>
+    <section id="hero" aria-label="Featured photographs" aria-roledescription="carousel">
+      <button id="heroPhoto" aria-label="View featured photograph"></button>
+      <div class="hero-controls inset">
+        <div class="caption" aria-live="polite">
+          <h1 class="sr-only"></h1>
+          <div class="meta"><span id="place"></span><button class="icon" id="info" data-icon="info" data-size="18" aria-label="Photo details"></button></div>
+        </div>
+        <div class="pager">
+          <div class="count"><span id="position"></span><span class="bar"><span></span></span><span id="total"></span></div>
+          <button class="round" id="prev" data-icon="left" data-size="22" aria-label="Previous featured photo"></button>
+          <button class="round" id="next" data-icon="right" data-size="22" aria-label="Next featured photo"></button>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="inset" aria-labelledby="heading">
+      <div class="toolbar">
+        <h2 id="heading">Work<sup id="amount"></sup></h2>
+        <div class="filters" aria-label="Filter by collection" role="group"></div>
+        <div class="layouts" role="group" aria-label="Gallery layout">
+          <button id="grid" class="icon" data-icon="grid" aria-label="Grid view" aria-pressed="true"></button>
+          <button id="list" class="icon" data-icon="list" aria-label="List view" aria-pressed="false"></button>
+        </div>
+      </div>
+      <div id="countries" class="countries" role="group" aria-label="Landscape by country" hidden></div>
+      <div id="gallery"></div>
+    </section>
+  </main>
+  <footer class="inset">
+    <span id="credit"></span>
+    <a href="#mast">Back to top <span data-icon="up" data-size="16"></span></a>
+  </footer>
+  <dialog id="about" aria-labelledby="aboutTitle">
+    <button class="icon close" data-icon="close" aria-label="Close about" autofocus></button>
+    <div id="aboutPhoto"></div>
+    <section><span class="eyebrow">About</span><h2 id="aboutTitle"></h2><p></p><div class="contact-links"></div></section>
+  </dialog>
+  <dialog id="contact" aria-labelledby="contactHeading">
+    <button class="icon close" data-icon="close" aria-label="Close contact" autofocus></button>
+    <div class="contact-inner">
+      <span class="eyebrow">Contact</span>
+      <h2 id="contactHeading"></h2>
+      <div class="contact-links"></div>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-label="Photograph viewer">
+    <div class="viewer-shell">
+      <div class="viewer-tools">
+        <span id="page"></span>
+        <button id="zoom" class="icon" data-icon="zoom" aria-label="Zoom in"></button>
+        <button id="details" class="icon" data-icon="info" aria-pressed="true" aria-label="Toggle photo details"></button>
+        <button class="icon close" data-icon="close" data-size="26" aria-label="Close viewer" autofocus></button>
+      </div>
+      <div class="stage">
+        <div id="canvas"></div>
+        <button class="round" id="previousPhoto" data-icon="left" aria-label="Previous photo"></button>
+        <button class="round" id="nextPhoto" data-icon="right" aria-label="Next photo"></button>
+      </div>
+      <section id="notes" aria-live="polite"></section>
+    </div>
+  </dialog>
+</body>
+</html>
